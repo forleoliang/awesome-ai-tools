@@ -1,15 +1,15 @@
 # Awesome AI Tools [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-> A curated directory of **464+** hand-picked, battle-tested AI tools, models, and workflows across coding, content creation, design, and automation.
+> A curated directory of **468+** hand-picked, battle-tested AI tools, models, and workflows across coding, content creation, design, and automation.
 
 Continuously maintained and verified by **[ToolifyNav](https://toolifynav.com)** — the curated AI tools directory.
 
-[![ToolifyNav](https://img.shields.io/badge/Directory-ToolifyNav.com-black?style=flat&logo=safari)](https://toolifynav.com) [![Tools Count](https://img.shields.io/badge/Curated%20Tools-464-blue?style=flat)](https://toolifynav.com) [![Last Updated](https://img.shields.io/badge/Last%20Updated-2026-11-30-green?style=flat)](https://toolifynav.com)
+[![ToolifyNav](https://img.shields.io/badge/Directory-ToolifyNav.com-black?style=flat&logo=safari)](https://toolifynav.com) [![Tools Count](https://img.shields.io/badge/Curated%20Tools-468-blue?style=flat)](https://toolifynav.com) [![Last Updated](https://img.shields.io/badge/Last%20Updated-2026-12-07-green?style=flat)](https://toolifynav.com)
 
 ## Table of Contents
 
-- [Coding & Development (43)](#coding-development)
-- [Writing & Editing (37)](#writing-editing)
+- [Coding & Development (45)](#coding-development)
+- [Writing & Editing (38)](#writing-editing)
 - [Marketing & Advertising (36)](#marketing-advertising)
 - [Image Generation & Editing (37)](#image-generation-editing)
 - [Music & Audio (30)](#music-audio)
@@ -18,7 +18,7 @@ Continuously maintained and verified by **[ToolifyNav](https://toolifynav.com)**
 - [Chatbots & Virtual Assistants (31)](#chatbots-virtual-assistants)
 - [Education & Translation (31)](#education-translation)
 - [Social Media Management (31)](#social-media-management)
-- [Art & Creative Design (32)](#art-creative-design)
+- [Art & Creative Design (33)](#art-creative-design)
 - [Video Generation & Animation (38)](#video-generation-animation)
 - [Voice Generation & Conversion (34)](#voice-generation-conversion)
 - [Submit Your AI Tool](#submit-your-ai-tool)
@@ -30,6 +30,8 @@ Continuously maintained and verified by **[ToolifyNav](https://toolifynav.com)**
 
 - **[Devin](https://devin.ai)** (`Freemium`) — Devin is the world's first autonomous AI software engineer by Cognition AI, capable of planning, coding, debugging, and deploying complex software projects. [Review & Details on ToolifyNav](https://toolifynav.com/item/devin)
 - **[Framer](https://www.framer.com)** (`Freemium`) — Design-led marketing sites that become public URLs — motion, CMS, no sprint team required. [Review & Details on ToolifyNav](https://toolifynav.com/item/framer)
+- **[Hatchery](https://hatchery.build/)** (`Paid`) — A shared workspace for building, reviewing and scoring RL environments and agent benchmarks, with containerised trials and shareable leaderboards. [Review & Details on ToolifyNav](https://toolifynav.com/item/hatchery)
+- **[Requesty](https://www.requesty.ai/)** (`Freemium`) — A production AI gateway putting 600+ models from 30+ providers behind one OpenAI-compatible endpoint, with routing, caching and EU residency. [Review & Details on ToolifyNav](https://toolifynav.com/item/requesty)
 - **[CopilotKit](https://www.copilotkit.ai/)** (`Freemium`) — Open-source React framework and SDK for integrating in-app AI copilots, generative UI, and autonomous agent workflows into web applications. [Review & Details on ToolifyNav](https://toolifynav.com/item/copilotkit)
 - **[Supermaven](https://supermaven.com/)** (`Freemium`) — Ultra-fast AI code completion tool featuring sub-second latency and an unprecedented one-million-token context window across large repositories. [Review & Details on ToolifyNav](https://toolifynav.com/item/supermaven)
 - **[Void](https://voideditor.com/)** (`Free`) — Open-source AI code editor forked from VS Code that connects straight to any model provider, including locally hosted models. [Review & Details on ToolifyNav](https://toolifynav.com/item/void)
@@ -82,6 +84,7 @@ Continuously maintained and verified by **[ToolifyNav](https://toolifynav.com)**
 - **[Grammarly](https://www.grammarly.com)** (`Freemium`) — Last-mile grammar, tone, and clarity in the text boxes where writing actually happens. [Review & Details on ToolifyNav](https://toolifynav.com/item/grammarly)
 - **[Wordtune](https://www.wordtune.com)** (`Freemium`) — AI rewriting assistant — rephrase sentences for clarity, tone, and fluent English. [Review & Details on ToolifyNav](https://toolifynav.com/item/wordtune)
 - **[ProWritingAid](https://prowritingaid.com/)** (`Freemium`) — ProWritingAid is a comprehensive editing and grammar software platform for long-form writers, authors, and professionals, analyzing style, pacing, and manuscript consistency. [Review & Details on ToolifyNav](https://toolifynav.com/item/prowritingaid)
+- **[Draftmux](https://draftmux.raine.dev/)** (`Free`) — A local editor for polishing what your coding agent wrote — PR descriptions, issues, Slack updates — next to a live preview of where it will land. [Review & Details on ToolifyNav](https://toolifynav.com/item/draftmux)
 - **[TextCortex](https://textcortex.com/)** (`Freemium`) — Customizable AI writing copilot and knowledge assistant that adapts to your unique tone of voice across web browsers and apps. [Review & Details on ToolifyNav](https://toolifynav.com/item/textcortex)
 - **[Elephas](https://elephas.app/)** (`Paid ($4.99)`) — Privacy-first personal AI writing assistant and Super Brain knowledge base built natively for Mac, iPhone, and iPad. [Review & Details on ToolifyNav](https://toolifynav.com/item/elephas)
 - **[Originality.ai](https://originality.ai/)** (`Paid ($12.95)`) — Content checking suite for writers: AI authorship detection, plagiarism, readability, grammar, guideline and fact verification. [Review & Details on ToolifyNav](https://toolifynav.com/item/originality-ai)
@@ -142,7 +145,7 @@ Continuously maintained and verified by **[ToolifyNav](https://toolifynav.com)**
 - **[Anyword](https://www.anyword.com)** (`Freemium`) — AI copy platform for GTM teams — performance prediction and brand context on marketing text. [Review & Details on ToolifyNav](https://toolifynav.com/item/anyword)
 - **[AdCreative.ai](https://www.adcreative.ai/)** (`Paid`) — AdCreative.ai is an AI advertising platform that generates high-converting ad banners, social creatives, and ad copy with automated performance scoring. [Review & Details on ToolifyNav](https://toolifynav.com/item/adcreative-ai)
 - **[Clay](https://www.clay.com/)** (`Freemium`) — Clay is a go-to-market data enrichment and outbound prospecting platform that combines 50+ data providers with AI agents to build targeted lead lists and personalized campaigns. [Review & Details on ToolifyNav](https://toolifynav.com/item/clay)
-- **[Migma AI](https://migma.ai)** (`Freemium`) — Turns a campaign brief into on-brand HTML email — layout and copy — so you can send without a dedicated designer. [Review & Details on ToolifyNav](https://toolifynav.com/item/migma-ai)
+- **[Migma AI](https://migma.ai)** (`Freemium`) — Migma turns a campaign brief into on-brand HTML email — layout and copy in one pass, so a marketer can ship a send without waiting on a designer. It stops at the HTML: list hygiene, deliverability and CRM stay with your ESP. [Review & Details on ToolifyNav](https://toolifynav.com/item/migma-ai)
 - **[Ahrefs](https://ahrefs.com)** (`Paid`) — SEO research suite for deciding what is worth writing — before anyone opens a blank doc. [Review & Details on ToolifyNav](https://toolifynav.com/item/ahrefs)
 - **[Semrush](https://www.semrush.com)** (`Paid`) — One login for keywords, audits, competitive tracking, and more — the risk is paying for twenty features and using two. [Review & Details on ToolifyNav](https://toolifynav.com/item/semrush)
 - **[HubSpot AI](https://www.hubspot.com/products/artificial-intelligence)** (`Freemium`) — AI only where HubSpot is already the OS — contacts, deals, and pages, not a reason to buy the CRM. [Review & Details on ToolifyNav](https://toolifynav.com/item/hubspot-ai)
@@ -265,7 +268,7 @@ Continuously maintained and verified by **[ToolifyNav](https://toolifynav.com)**
 - **[Elicit](https://elicit.org)** (`Freemium`) — Paper search and extraction tables for people running something like a systematic review. [Review & Details on ToolifyNav](https://toolifynav.com/item/elicit)
 - **[Julius AI](https://julius.ai)** (`Freemium`) — Conversational analysis on connected data: ask a cohort question, inspect the path, chart it. [Review & Details on ToolifyNav](https://toolifynav.com/item/julius-ai)
 - **[ResearchRabbit](https://www.researchrabbit.ai)** (`Free`) — A literature recommendation feed that grows with a thesis across months, if you prune it. [Review & Details on ToolifyNav](https://toolifynav.com/item/researchrabbit)
-- **[Scite](https://scite.ai)** (`Freemium`) — Classifies citations as supporting, contrasting, or mentioning — count is not applause. [Review & Details on ToolifyNav](https://toolifynav.com/item/scite)
+- **[Scite](https://scite.ai)** (`Freemium`) — Scite sorts the citations behind a paper into supporting, contrasting, and mentioning. It will not tell you what to read — it tells you whether the papers you already trust are still holding up. [Review & Details on ToolifyNav](https://toolifynav.com/item/scite)
 - **[Tableau AI](https://www.tableau.com)** (`Paid`) — AI on top of Tableau — useful only after certified metrics exist. [Review & Details on ToolifyNav](https://toolifynav.com/item/tableau-ai)
 
 ## Office & Productivity
@@ -420,6 +423,7 @@ Continuously maintained and verified by **[ToolifyNav](https://toolifynav.com)**
 
 - **[Khroma](https://www.khroma.co)** (`Free`) — AI color tool that learns your taste and generates endless searchable palettes. [Review & Details on ToolifyNav](https://toolifynav.com/item/khroma)
 - **[Uizard](https://uizard.io)** (`Freemium`) — Sketches and prompts become editable UI mockups so teams can argue about screens early. [Review & Details on ToolifyNav](https://toolifynav.com/item/uizard)
+- **[DrawSolve](https://drawsolve.com/)** (`Paid ($9)`) — A patent-pending neurosymbolic engine that turns a hand sketch and a written brief into an interactive engineering model with governing equations. [Review & Details on ToolifyNav](https://toolifynav.com/item/drawsolve)
 - **[Blockade Labs](https://www.blockadelabs.com/)** (`Freemium`) — Generative AI worldbuilding tool creating 360-degree panoramic skybox environments and depth maps from simple text prompts and sketches. [Review & Details on ToolifyNav](https://toolifynav.com/item/blockade-labs)
 - **[Tripo AI](https://www.tripo3d.ai/)** (`Freemium`) — Next-generation 3D AI foundation model turning text prompts and 2D reference images into production-ready 3D meshes in seconds. [Review & Details on ToolifyNav](https://toolifynav.com/item/tripo-ai)
 - **[Civitai](https://civitai.com/)** (`Freemium`) — Community hub for Stable Diffusion and Flux models, LoRAs and checkpoints, with an in-site generation studio and Buzz credit system. [Review & Details on ToolifyNav](https://toolifynav.com/item/civitai)
