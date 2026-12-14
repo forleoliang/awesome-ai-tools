@@ -1,22 +1,22 @@
 # Awesome AI Tools [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-> A curated directory of **468+** hand-picked, battle-tested AI tools, models, and workflows across coding, content creation, design, and automation.
+> A curated directory of **474+** hand-picked, battle-tested AI tools, models, and workflows across coding, content creation, design, and automation.
 
 Continuously maintained and verified by **[ToolifyNav](https://toolifynav.com)** — the curated AI tools directory.
 
-[![ToolifyNav](https://img.shields.io/badge/Directory-ToolifyNav.com-black?style=flat&logo=safari)](https://toolifynav.com) [![Tools Count](https://img.shields.io/badge/Curated%20Tools-468-blue?style=flat)](https://toolifynav.com) [![Last Updated](https://img.shields.io/badge/Last%20Updated-2026-12-07-green?style=flat)](https://toolifynav.com)
+[![ToolifyNav](https://img.shields.io/badge/Directory-ToolifyNav.com-black?style=flat&logo=safari)](https://toolifynav.com) [![Tools Count](https://img.shields.io/badge/Curated%20Tools-474-blue?style=flat)](https://toolifynav.com) [![Last Updated](https://img.shields.io/badge/Last%20Updated-2026-12-14-green?style=flat)](https://toolifynav.com)
 
 ## Table of Contents
 
-- [Coding & Development (45)](#coding-development)
+- [Coding & Development (47)](#coding-development)
 - [Writing & Editing (38)](#writing-editing)
-- [Marketing & Advertising (36)](#marketing-advertising)
+- [Marketing & Advertising (37)](#marketing-advertising)
 - [Image Generation & Editing (37)](#image-generation-editing)
 - [Music & Audio (30)](#music-audio)
 - [Research & Data Analysis (41)](#research-data-analysis)
-- [Office & Productivity (43)](#office-productivity)
-- [Chatbots & Virtual Assistants (31)](#chatbots-virtual-assistants)
-- [Education & Translation (31)](#education-translation)
+- [Office & Productivity (44)](#office-productivity)
+- [Chatbots & Virtual Assistants (32)](#chatbots-virtual-assistants)
+- [Education & Translation (32)](#education-translation)
 - [Social Media Management (31)](#social-media-management)
 - [Art & Creative Design (33)](#art-creative-design)
 - [Video Generation & Animation (38)](#video-generation-animation)
@@ -30,6 +30,8 @@ Continuously maintained and verified by **[ToolifyNav](https://toolifynav.com)**
 
 - **[Devin](https://devin.ai)** (`Freemium`) — Devin is the world's first autonomous AI software engineer by Cognition AI, capable of planning, coding, debugging, and deploying complex software projects. [Review & Details on ToolifyNav](https://toolifynav.com/item/devin)
 - **[Framer](https://www.framer.com)** (`Freemium`) — Design-led marketing sites that become public URLs — motion, CMS, no sprint team required. [Review & Details on ToolifyNav](https://toolifynav.com/item/framer)
+- **[Fennec](https://runfennec.com/)** (`Freemium`) — An always-on cloud home for coding agents such as Claude Code, Codex and Pi, reachable from your Mac or phone, with self-hosting available for free. [Review & Details on ToolifyNav](https://toolifynav.com/item/fennec)
+- **[Mostra](https://mostradev.com/)** (`Freemium`) — An open-source layer that lets an AI agent show people interactive pages — dashboards, forms, approvals — instead of long chat replies, and bring their answers back to the agent. [Review & Details on ToolifyNav](https://toolifynav.com/item/mostra)
 - **[Hatchery](https://hatchery.build/)** (`Paid`) — A shared workspace for building, reviewing and scoring RL environments and agent benchmarks, with containerised trials and shareable leaderboards. [Review & Details on ToolifyNav](https://toolifynav.com/item/hatchery)
 - **[Requesty](https://www.requesty.ai/)** (`Freemium`) — A production AI gateway putting 600+ models from 30+ providers behind one OpenAI-compatible endpoint, with routing, caching and EU residency. [Review & Details on ToolifyNav](https://toolifynav.com/item/requesty)
 - **[CopilotKit](https://www.copilotkit.ai/)** (`Freemium`) — Open-source React framework and SDK for integrating in-app AI copilots, generative UI, and autonomous agent workflows into web applications. [Review & Details on ToolifyNav](https://toolifynav.com/item/copilotkit)
@@ -117,6 +119,7 @@ Continuously maintained and verified by **[ToolifyNav](https://toolifynav.com)**
 
 ## Marketing & Advertising
 
+- **[Hide and Seek](https://hideandseek.bot/)** (`Freemium`) — An answer-engine optimisation scorecard that checks whether AI assistants can reach and read your site, then shows who those assistants recommend instead of you. [Review & Details on ToolifyNav](https://toolifynav.com/item/hideandseek)
 - **[Smartly.io](https://www.smartly.io/)** (`Paid ($1000)`) — Enterprise AI digital advertising platform automating creative production, cross-channel media buying, and real-time campaign optimization. [Review & Details on ToolifyNav](https://toolifynav.com/item/smartly-io)
 - **[Plai](https://www.plai.io/)** (`Paid ($39)`) — Simplified cross-platform AI advertising tool helping small businesses launch and optimize Google, Meta, and TikTok ad campaigns in minutes. [Review & Details on ToolifyNav](https://toolifynav.com/item/plai)
 - **[Intercom Fin](https://www.intercom.com/fin)** (`Paid ($0.99)`) — Intercom's customer-facing AI agent that answers support questions, qualifies leads and follows up on sales conversations. [Review & Details on ToolifyNav](https://toolifynav.com/item/intercom-fin)
@@ -277,6 +280,7 @@ Continuously maintained and verified by **[ToolifyNav](https://toolifynav.com)**
 - **[Fireflies.ai](https://fireflies.ai)** (`Freemium`) — Meeting recorder and conversation intelligence aimed at deals and searchable call history. [Review & Details on ToolifyNav](https://toolifynav.com/item/fireflies-ai)
 - **[Napkin AI](https://www.napkin.ai)** (`Freemium`) — Text-to-visual tool that turns pasted paragraphs into editable diagrams, flowcharts, mind maps and charts for slides and docs. [Review & Details on ToolifyNav](https://toolifynav.com/item/napkin-ai)
 - **[Gamma](https://gamma.app)** (`Freemium`) — Fast narrative decks for founder updates and explainers when PowerPoint archaeology would kill the story. [Review & Details on ToolifyNav](https://toolifynav.com/item/gamma)
+- **[Embarko](https://embarko.ai/)** (`Freemium`) — A shared workspace that hosts the apps, dashboards, forms and reports people build with AI, at a link teammates can open and edit instead of leaving them in one chat on one laptop. [Review & Details on ToolifyNav](https://toolifynav.com/item/embarko)
 - **[Supernormal](https://supernormal.com/)** (`Freemium`) — AI meeting recorder and note-taker that transcribes conversations, drafts executive summaries, and extracts actionable tasks across Meet, Zoom, and Teams. [Review & Details on ToolifyNav](https://toolifynav.com/item/supernormal)
 - **[Craft](https://www.craft.do/)** (`Freemium`) — Native visual document editor and team workspace with integrated AI assistant for writing, summarizing, and structured documentation. [Review & Details on ToolifyNav](https://toolifynav.com/item/craft)
 - **[Coda](https://coda.io/)** (`Freemium`) — All-in-one workspace where documents, tables and small applications share one sheet-like canvas, now part of Superhuman Docs. [Review & Details on ToolifyNav](https://toolifynav.com/item/coda)
@@ -319,6 +323,7 @@ Continuously maintained and verified by **[ToolifyNav](https://toolifynav.com)**
 
 ## Chatbots & Virtual Assistants
 
+- **[Merrai](https://merrai.co/)** (`Paid`) — An early-access unified context layer that syncs conversations and connected app data from ChatGPT, Claude, Gemini and others into one place your agents can read. [Review & Details on ToolifyNav](https://toolifynav.com/item/merrai)
 - **[Wonderchat](https://wonderchat.io/)** (`Freemium`) — AI chatbot builder that turns website links, PDFs, and documentation into ChatGPT-powered customer support widgets in minutes. [Review & Details on ToolifyNav](https://toolifynav.com/item/wonderchat)
 - **[SiteGPT](https://sitegpt.ai/)** (`Paid ($39)`) — No-code customer service AI chatbot trained on website content, help center articles, and internal docs to answer visitor inquiries instantly. [Review & Details on ToolifyNav](https://toolifynav.com/item/sitegpt)
 - **[OpenRouter Chat](https://openrouter.ai/)** (`Freemium`) — Single interface and API that routes requests to hundreds of models from dozens of providers with pay-per-token pricing. [Review & Details on ToolifyNav](https://toolifynav.com/item/openrouter-chat)
@@ -356,6 +361,7 @@ Continuously maintained and verified by **[ToolifyNav](https://toolifynav.com)**
 - **[Quizgecko](https://quizgecko.com)** (`Freemium`) — Study platform that turns your notes, PDFs and slides into quizzes, flashcards, study guides and audio reviews. [Review & Details on ToolifyNav](https://toolifynav.com/item/quizgecko)
 - **[Knowt](https://knowt.com)** (`Freemium`) — Free Quizlet-style study platform with AI notes, flashcards, and practice tests. [Review & Details on ToolifyNav](https://toolifynav.com/item/knowt)
 - **[Diffit](https://www.diffit.me)** (`Freemium`) — AI for teachers — adapt any text into leveled readings, questions, and classroom activities. [Review & Details on ToolifyNav](https://toolifynav.com/item/diffit)
+- **[JiffyLang](https://jiffylang.com/)** (`Free`) — AI website translation that needs only a script tag or a WordPress plugin, creating real translated URLs and hreflang tags while keeping new text current automatically. [Review & Details on ToolifyNav](https://toolifynav.com/item/jiffylang)
 - **[Cramly.ai](https://www.cramly.ai/)** (`Paid ($3.99)`) — AI-powered study partner and academic writing assistant helping high school and college students outline, research, and study efficiently. [Review & Details on ToolifyNav](https://toolifynav.com/item/cramly-ai)
 - **[PraxiLabs](https://praxilabs.com/)** (`Freemium`) — Interactive 3D virtual laboratory simulation platform for STEM education in biology, chemistry, and physics with AI guidance. [Review & Details on ToolifyNav](https://toolifynav.com/item/praxilabs)
 - **[Memrise](https://www.memrise.com/)** (`Freemium`) — Language learning app built on native-speaker video and AI tutoring, with courses aimed at specific real goals. [Review & Details on ToolifyNav](https://toolifynav.com/item/memrise)
