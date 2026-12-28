@@ -1,10 +1,10 @@
 # Awesome AI Tools [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-> A curated directory of **479+** hand-picked, battle-tested AI tools, models, and workflows across coding, content creation, design, and automation.
+> A curated directory of **485+** hand-picked, battle-tested AI tools, models, and workflows across coding, content creation, design, and automation.
 
 Continuously maintained and verified by **[ToolifyNav](https://toolifynav.com)** — the curated AI tools directory.
 
-[![ToolifyNav](https://img.shields.io/badge/Directory-ToolifyNav.com-black?style=flat&logo=safari)](https://toolifynav.com) [![Tools Count](https://img.shields.io/badge/Curated%20Tools-479-blue?style=flat)](https://toolifynav.com) [![Last Updated](https://img.shields.io/badge/Last%20Updated-2026-12-21-green?style=flat)](https://toolifynav.com)
+[![ToolifyNav](https://img.shields.io/badge/Directory-ToolifyNav.com-black?style=flat&logo=safari)](https://toolifynav.com) [![Tools Count](https://img.shields.io/badge/Curated%20Tools-485-blue?style=flat)](https://toolifynav.com) [![Last Updated](https://img.shields.io/badge/Last%20Updated-2026-12-28-green?style=flat)](https://toolifynav.com)
 
 ## Table of Contents
 
@@ -18,11 +18,14 @@ Continuously maintained and verified by **[ToolifyNav](https://toolifynav.com)**
 - [Chatbots & Virtual Assistants (32)](#chatbots-virtual-assistants)
 - [Education & Translation (32)](#education-translation)
 - [Social Media Management (31)](#social-media-management)
-- [AI Agents & Automation (1)](#ai-agents-automation)
+- [Design & UI (1)](#design-ui)
+- [AI Agents & Automation (2)](#ai-agents-automation)
 - [Art & Creative Design (33)](#art-creative-design)
-- [Code & Development (1)](#code-development)
+- [Code & Development (2)](#code-development)
 - [Data & Analytics (1)](#data-analytics)
-- [Productivity (1)](#productivity)
+- [Ecommerce & Sales Tools (1)](#ecommerce-sales-tools)
+- [Image & Art (1)](#image-art)
+- [Productivity (2)](#productivity)
 - [Video Generation (1)](#video-generation)
 - [Video Generation & Animation (38)](#video-generation-animation)
 - [Voice Generation & Conversion (34)](#voice-generation-conversion)
@@ -430,8 +433,13 @@ Continuously maintained and verified by **[ToolifyNav](https://toolifynav.com)**
 - **[Buffer](https://buffer.com)** (`Freemium`) — A small-team social calendar: queue posts across networks without an enterprise suite. [Review & Details on ToolifyNav](https://toolifynav.com/item/buffer)
 - **[Typefully](https://typefully.com)** (`Freemium`) — A writing room for X — threads treated like mini-essays, not a twelve-network suite. [Review & Details on ToolifyNav](https://toolifynav.com/item/typefully)
 
+## Design & UI
+
+- **[Playyy](https://playyy.ai/)** (`Freemium`) — An AI design agent that turns one brief into editable visuals, decks, documents and sites on a single canvas. [Review & Details on ToolifyNav](https://toolifynav.com/item/playyy)
+
 ## AI Agents & Automation
 
+- **[Pushary](https://pushary.com/)** (`Freemium`) — A human-in-the-loop approval app that sends AI agent permission requests to your phone, Mac notch or Slack so long-running agents keep moving. [Review & Details on ToolifyNav](https://toolifynav.com/item/pushary)
 - **[Vespin](https://vespin.dev/)** (`Freemium`) — A shared workspace where your team and a roster of persistent coding agents work through tasks in one inbox. [Review & Details on ToolifyNav](https://toolifynav.com/item/vespin)
 
 ## Art & Creative Design
@@ -472,14 +480,24 @@ Continuously maintained and verified by **[ToolifyNav](https://toolifynav.com)**
 
 ## Code & Development
 
+- **[21st](https://21st.dev/)** (`Freemium`) — A taste layer for coding agents: save real UI references with reasons, browse 12,000+ React components and compare agent output on a shared canvas. [Review & Details on ToolifyNav](https://toolifynav.com/item/21st)
 - **[Whiteboard](https://whiteboard.build/)** (`Freemium`) — A visual code-review workspace that turns huge pull requests into linked diagrams, videos and agent traces. [Review & Details on ToolifyNav](https://toolifynav.com/item/whiteboard)
 
 ## Data & Analytics
 
 - **[Dotplane](https://dotplane.ai/)** (`Freemium`) — A desktop data workbench that browses, edits and analyses local databases without exporting to a notebook. [Review & Details on ToolifyNav](https://toolifynav.com/item/dotplane)
 
+## Ecommerce & Sales Tools
+
+- **[Shop Honestly](https://shop.usehonestly.com/)** (`Free`) — A free Chrome extension that brings real product opinions from Reddit, TikTok, YouTube and Instagram onto shopping pages, with ads and AI content labelled. [Review & Details on ToolifyNav](https://toolifynav.com/item/shop-honestly)
+
+## Image & Art
+
+- **[Microsprite](https://microsprite.com/)** (`Free`) — A free browser pixel-art editor with frame-by-frame animation, layers, sprite-sheet exports and an MCP server that lets AI agents draw sprites. [Review & Details on ToolifyNav](https://toolifynav.com/item/microsprite)
+
 ## Productivity
 
+- **[GoalKicker](https://goalkicker.app/)** (`Freemium`) — A goal-setting app that turns one goal into dated steps, surfaces the next action each morning and connects to Claude, ChatGPT and other assistants. [Review & Details on ToolifyNav](https://toolifynav.com/item/goalkicker)
 - **[WiseTom](https://wisetom.com/)** (`Freemium`) — A learning app that turns course ideas into spoken role-play and gives feedback on what you actually said. [Review & Details on ToolifyNav](https://toolifynav.com/item/wisetom)
 
 ## Video Generation
